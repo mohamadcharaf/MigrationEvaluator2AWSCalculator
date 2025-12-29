@@ -2,7 +2,7 @@
 
 A user-friendly tool that converts Migration Evaluator Excel output files to AWS Calculator bulk import format, making it easy to estimate AWS costs for your migration projects.
 
-[![GitHub release](https://img.shields.io/github/release/YOUR_USERNAME/YOUR_REPO_NAME.svg)](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/releases)
+[![GitHub release](https://img.shields.io/github/release/mohamadcharaf/MigrationEvaluator2AWSCalculator.svg)](https://github.com/mohamadcharaf/MigrationEvaluator2AWSCalculator/releases)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 
@@ -20,29 +20,29 @@ A user-friendly tool that converts Migration Evaluator Excel output files to AWS
 ### Method 1: Download ZIP (Easiest)
 
 1. **Download the project**:
-   - Go to [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME)
+   - Go to [https://github.com/mohamadcharaf/MigrationEvaluator2AWSCalculator](https://github.com/mohamadcharaf/MigrationEvaluator2AWSCalculator)
    - Click the green **"Code"** button
    - Select **"Download ZIP"**
    - Extract the ZIP file to your desired location
 
 2. **Navigate to the project folder**:
    ```bash
-   cd YOUR_REPO_NAME-main
+   cd MigrationEvaluator2AWSCalculator-main
    ```
 
 ### Method 2: Git Clone (Recommended for developers)
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git clone https://github.com/mohamadcharaf/MigrationEvaluator2AWSCalculator.git
 
 # Navigate to the project folder
-cd YOUR_REPO_NAME
+cd MigrationEvaluator2AWSCalculator
 ```
 
 ### Method 3: Download Latest Release
 
-1. Go to [Releases](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/releases)
+1. Go to [Releases](https://github.com/mohamadcharaf/MigrationEvaluator2AWSCalculator/releases)
 2. Download the latest release ZIP file
 3. Extract and navigate to the folder
 
@@ -122,7 +122,7 @@ YOUR_REPO_NAME/
 **macOS/Linux:**
 ```bash
 # Navigate to project folder (adjust path as needed)
-cd YOUR_REPO_NAME
+cd MigrationEvaluator2AWSCalculator
 
 # Create virtual environment
 python3 -m venv converter-env
@@ -139,7 +139,7 @@ pip install -r requirements.txt
 **Windows (Command Prompt):**
 ```cmd
 # Navigate to project folder (adjust path as needed)
-cd YOUR_REPO_NAME
+cd MigrationEvaluator2AWSCalculator
 
 # Create virtual environment
 python -m venv converter-env
@@ -156,7 +156,7 @@ pip install -r requirements.txt
 **Windows (PowerShell):**
 ```powershell
 # Navigate to project folder (adjust path as needed)
-cd YOUR_REPO_NAME
+cd MigrationEvaluator2AWSCalculator
 
 # Create virtual environment
 python -m venv converter-env
@@ -508,94 +508,6 @@ converter.load_migration_data("input.xlsx", "Sheet1")
 converter.load_template_structure("template.xlsx")
 converter.convert_and_fill_template("output.xlsx")
 ```
-
-## 📄 License
-
-This project is provided as-is for migration planning purposes. Please ensure compliance with your organization's data handling policies.
-
-## 🤝 Contributing
-
-We welcome contributions! Here's how you can help:
-
-1. **Fork the repository** on GitHub
-2. **Create a feature branch**: `git checkout -b feature/your-feature-name`
-3. **Make your changes** and test thoroughly
-4. **Commit your changes**: `git commit -am 'Add some feature'`
-5. **Push to the branch**: `git push origin feature/your-feature-name`
-6. **Create a Pull Request** on GitHub
-
-### Development Setup
-
-```bash
-# Clone your fork
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-cd YOUR_REPO_NAME
-
-# Create development environment
-python3 -m venv dev-env
-source dev-env/bin/activate  # On Windows: dev-env\Scripts\activate
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Run tests (if available)
-python -m pytest
-
-# Start development server
-streamlit run streamlit_app.py
-```
-
-### Reporting Issues
-
-Found a bug or have a feature request?
-
-1. Check [existing issues](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/issues)
-2. Create a [new issue](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/issues/new) with:
-   - Clear description of the problem
-   - Steps to reproduce
-   - Expected vs actual behavior
-   - Your operating system and Python version
-   - Sample files (if applicable)
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🌟 Support the Project
-
-If this tool helps you with your AWS migration planning:
-
-- ⭐ **Star the repository** on GitHub
-- 🐛 **Report bugs** and suggest features
-- 🤝 **Contribute** improvements
-- 📢 **Share** with your colleagues
-
-## 📞 Support & Community
-
-- **Issues**: [GitHub Issues](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/discussions)
-- **Wiki**: [Project Wiki](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/wiki)
-
-For technical support:
-1. Check this README for common solutions
-2. Search [existing issues](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/issues)
-3. Create a new issue with detailed information
-4. Join the community discussions
-
----
-
-## 🚀 Quick Links
-
-- **[Download Latest Release](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/releases/latest)**
-- **[View Source Code](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME)**
-- **[Report Issues](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/issues)**
-- **[Contribute](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/blob/main/CONTRIBUTING.md)**
-
-**Happy migrating! 🌟**
-
-*Convert your migration data to AWS cost estimates in minutes, not hours.*
-
----
 
 ## 👨‍💻 Author & Contact
 
